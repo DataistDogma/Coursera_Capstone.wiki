@@ -74,18 +74,45 @@ Example results include:
 
 Suburbs with a reputation of being wealthy and homogenous were grouped recommended together. 
 
+|  |	postcode	|suburb	| state	|Venues Cluster	|Income	|Age	|Ancestry Cluster|
+| --- | --- | --- | -- | --- | --- | --- | --- |
+|4	|3206|	albert park|	VIC|	2.0|	2263.00|	43|	2.0|
+|17	|3147|	ashburton|	VIC|	2.0|	2251.00|	39|	1.0|
+|33	|3193|	beaumaris|	VIC|	2.0|	2214.00|	46|	2.0|
+|45	|3193|	black rock|	VIC|	2.0|	2109.00|	46|	2.0|
+|61	|3187|	brighton east|	VIC|	2.0|	2065.00|	44|	2.0|
+|172	|3146|	glen iris|VIC|	2.0|	2195.00| 37|	2.0|
+|204	|3079|	ivanhoe east	|VIC|	2.0|	2495.00|	43|	1.0|
+|310	|3207|	port melbourne|	VIC|	2.0|	2190.00	|40|	2.0|
+|377	|3142|	toorak|	VIC|	2.0|	2311.00|	45|	2.0|
+|398	|3096|	wattle glen|	VIC|	2.0|	1927.00|	42|	2.0|
+
 Suburbs which are lower income and ethnically diverse were recommended together. 'Dandenong' is an outer suburb of melbourne with a large African and East Asian population. 
-| Suburb | Similarity Score |
-| --- | --- |
-| *dandenong* |         0.000000
-| hadfield  |         0.155356
-| deer park |           0.228435
-| sunshine west |       0.231606
-| coolaroo |            0.232687
-| roxburgh park |       0.288357
-| caroline springs |    0.303710
-| noble park |          0.317990
-| kilsyth |             0.358078
-| meadow heights  |     0.359046
+
+|  |	postcode	|suburb |	state	|Venues Cluster	|Income	|Age	|Ancestry Cluster|
+| --- | --- | --- | -- | --- | --- | --- | --- |
+|88	|3023	|caroline springs	|VIC	|4.0	|1816.00	|33	|6.0|
+|114	|3048	|coolaroo	|VIC	|4.0	|902.00	        |36     |7.0|
+|122	|3175	|dandenong	|VIC	|4.0	|1026.00	|32	|6.0|
+|127	|3023	|deer park	|VIC	|4.0	|1245.00	|34	|7.0|
+|179	|3046	|hadfield	|VIC	|4.0	|1137.00	|38	|6.0|
+|222	|3137	|kilsyth	|VIC	|4.0	|1338.00	|39	|5.0|
+|252	|3048	|meadow heights	|VIC	|4.0	|1044.00	|31	|9.0|
+|282	|3174	|noble park	|VIC	|3.0	|1108.00	|34	|6.0|
+|335	|3064	|roxburgh park	|VIC	|4.0	|1358.00	|29	|7.0|
+|363	|3020	|sunshine west	|VIC	|4.0	|1147.00	|36	|7.0|
 
 Inner city 'hipster' suburbs were recommended together.
+
+|  |	postcode	|suburb |	state	|Venues Cluster	|Income	|Age	|Ancestry Cluster|
+| --- | --- | --- | -- | --- | --- | --- | --- |
+|66|	3057|	brunswick east|	VIC|	0.0|	1726.00|	32|	1.0|
+|108|	3068|	clifton hill|	VIC|	0.0|	2272.00|	36|	5.0|
+|110|	3058|	coburg	|       VIC|	0.0|	1638.00|	35|	6.0|
+|135|	3008|	docklands|	VIC|	0.0|	1868.00|	30|	1.0|
+|159|	3068|	fitzroy north|	VIC|	0.0|	1920.00|	36|	5.0|
+|185|	3123|	hawthorn east|	VIC|	0.0|	1976.00|	34|	2.0|
+|311|	3181|	prahran	|       VIC|	0.0|	1850.00|	33|	4.0|
+|317|	3054|	princes hill|	VIC|	0.0|	1857.00|	36|	1.0|
+|350|	3141|	south yarra|	VIC|	0.0|	1813.00|	32|	2.0|
+|414|	3085|	yallambie|	VIC|	1.0|	1871.00|	35|	4.0|
