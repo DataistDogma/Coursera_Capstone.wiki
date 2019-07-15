@@ -1,7 +1,5 @@
 # **Background and problem statement**
 
-### An Australian Suburb Recommendation Engine
-
 Recommendation engines provide users with lists of items they may be interested in. Media streaming platforms like Netflix use a recommendation engine to list movies a user may be interested in based on the movies they have watched in the past, and retailers use similar techniques to provide lists of items similar to items a user has bought in an attempt to encourage additional purchases.
  
 In his book ‘Who’s your city’, Richard Florida puts forward a compelling case that choosing a place to live is as important as choosing a spouse or a career. It’s certainly more important than the next television series you’ll binge-watch.
@@ -16,6 +14,8 @@ The audience for this solution would be anyone considering spending time in a gi
 -	Students considering studying in a new city
 
 # Approach to the use of Data
+
+This recommendation engine focuses on Australian cities and towns.
 
 There is extensive publically available data for any given city, suburb or town which could be used in a recommendation engine. This includes demographic information such as age, income & cultural background as well as information on amenities such as that provided by the Foursquare Places API.
 
