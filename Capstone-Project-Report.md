@@ -1,6 +1,6 @@
 # Australian Suburb Recommendation Engine
 
-## Background and problem statement
+## Section 1 - Background and problem statement
 
 Recommendation engines provide users with lists of items they may be interested in. Media streaming platforms like Netflix use a recommendation engine to list movies a user may be interested in based on the movies they have watched in the past, and retailers use similar techniques to provide lists of items similar to items a user has bought in an attempt to encourage additional purchases.
  
@@ -15,7 +15,7 @@ The audience for this solution would be anyone considering spending time in a gi
 -	Travelers deciding where to stay on a holiday 
 -	Students considering studying in a new city
 
-## Approach to the use of Data
+## Section 2 - Approach to the use of Data
 
 This recommendation engine focuses on Australian cities and towns.
 
