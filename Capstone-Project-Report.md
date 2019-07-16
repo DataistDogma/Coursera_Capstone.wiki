@@ -87,7 +87,7 @@ Example results include:
 |377	|3142|	**toorak**|	VIC|	2.0|	2311.00|	45|	2.0|
 |398	|3096|	wattle glen|	VIC|	2.0|	1927.00|	42|	2.0|
 
-* Suburbs which are lower income and ethnically diverse were recommended together. When I input 'Dandenong', an outer suburb of Melbourne with a large African and East Asian population, the recommended suburbs returned the following similar suburbs:
+* Suburbs which are lower income and ethnically diverse were recommended together. When I input 'Dandenong', an outer suburb of Melbourne with a large African and East Asian population, the following similar suburbs were recommended:
 
 |  |	postcode	|suburb |	state	|Venues Cluster	|Income	|Age	|Ancestry Cluster|
 | --- | --- | --- | -- | --- | --- | --- | --- |
