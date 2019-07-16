@@ -116,3 +116,15 @@ Example results include:
 |317|	3054|	princes hill|	VIC|	0.0|	1857.00|	36|	1.0|
 |350|	3141|	south yarra|	VIC|	0.0|	1813.00|	32|	2.0|
 |414|	3085|	yallambie|	VIC|	1.0|	1871.00|	35|	4.0|
+
+## Section 4 - Results
+
+There are myriad other possible features that could be used to predict similar suburbs. For example:
+* Size of houses, using number of bedrooms or land size. This data is available from similar sources to the data used in this project
+* Labour force demographics i.e. the employment profile of the region
+* Distance from the nearest Central Business District, obtainable from Geographic data providers
+* Crime statistics
+* etc.
+
+The model could also be tuned by appropriately weighting the different features. For example, a user may be interested in any suburb which is 'lively', i.e. has lots of restaurants and bars, regardless of the demographics of the people living there. For example, Venice in Italy has lots of great restaurants but not many of the people frequenting those restaurants actually live in Venice. 
+It may even be possible to adjust the weights dynamically by inferring the needs of the user entering the target suburb. For example, a user who selects a suburb which has one feature that is an 'outlier' of that particular data may want to weight that feature more heavily. Someone who is looking other suburbs similar to the Wealthiest suburb probably puts more weight on wealth as a feature. 
