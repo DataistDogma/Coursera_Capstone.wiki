@@ -128,3 +128,9 @@ There are myriad other possible features that could be used to predict similar s
 
 The model could also be tuned by appropriately weighting the different features. For example, a user may be interested in any suburb which is 'lively', i.e. has lots of restaurants and bars, regardless of the demographics of the people living there. For example, Venice in Italy has lots of great restaurants but not many of the people frequenting those restaurants actually live in Venice. 
 It may even be possible to adjust the weights dynamically by inferring the needs of the user entering the target suburb. For example, a user who selects a suburb which has one feature that is an 'outlier' of that particular data may want to weight that feature more heavily. Someone who is looking other suburbs similar to the Wealthiest suburb probably puts more weight on wealth as a feature. 
+
+Further personalisation could be incorporated if the model is deployed in a context where individual user preferences are available. For example, if the engine is part of a real estate search tool, recent searches by the user could be an additional feature in the recommendations. 
+
+## Section  5 - Conclusion
+
+Using the four features selected to build a recommendation system for suburbs was effective, and the core components relatively straightforward to develop. The real challenges lie in sourcing and munging appropriate data and interfacing with complex APIs. There are many options to further develop and refine the underlying model.
