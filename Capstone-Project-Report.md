@@ -72,7 +72,7 @@ Sample testing confirmed the accuracy of the model. Having lived in many suburbs
 
 Example results include:
 
-Suburbs with a reputation of being wealthy and homogenous were grouped recommended together. 
+* Suburbs with a reputation of being wealthy and homogenous were grouped recommended together. When I input 'Toorak', the wealthiest suburb, the recommender returned the following:
 
 |  |	postcode	|suburb	| state	|Venues Cluster	|Income	|Age	|Ancestry Cluster|
 | --- | --- | --- | -- | --- | --- | --- | --- |
@@ -84,16 +84,16 @@ Suburbs with a reputation of being wealthy and homogenous were grouped recommend
 |172	|3146|	glen iris|VIC|	2.0|	2195.00| 37|	2.0|
 |204	|3079|	ivanhoe east	|VIC|	2.0|	2495.00|	43|	1.0|
 |310	|3207|	port melbourne|	VIC|	2.0|	2190.00	|40|	2.0|
-|377	|3142|	toorak|	VIC|	2.0|	2311.00|	45|	2.0|
+|377	|3142|	**toorak**|	VIC|	2.0|	2311.00|	45|	2.0|
 |398	|3096|	wattle glen|	VIC|	2.0|	1927.00|	42|	2.0|
 
-Suburbs which are lower income and ethnically diverse were recommended together. 'Dandenong' is an outer suburb of melbourne with a large African and East Asian population. 
+* Suburbs which are lower income and ethnically diverse were recommended together. When I input 'Dandenong', an outer suburb of Melbourne with a large African and East Asian population, the recommended suburbs returned the following similar suburbs:
 
 |  |	postcode	|suburb |	state	|Venues Cluster	|Income	|Age	|Ancestry Cluster|
 | --- | --- | --- | -- | --- | --- | --- | --- |
 |88	|3023	|caroline springs	|VIC	|4.0	|1816.00	|33	|6.0|
 |114	|3048	|coolaroo	|VIC	|4.0	|902.00	        |36     |7.0|
-|122	|3175	|dandenong	|VIC	|4.0	|1026.00	|32	|6.0|
+|122	|3175	|**dandenong**	|VIC	|4.0	|1026.00	|32	|6.0|
 |127	|3023	|deer park	|VIC	|4.0	|1245.00	|34	|7.0|
 |179	|3046	|hadfield	|VIC	|4.0	|1137.00	|38	|6.0|
 |222	|3137	|kilsyth	|VIC	|4.0	|1338.00	|39	|5.0|
@@ -102,7 +102,7 @@ Suburbs which are lower income and ethnically diverse were recommended together.
 |335	|3064	|roxburgh park	|VIC	|4.0	|1358.00	|29	|7.0|
 |363	|3020	|sunshine west	|VIC	|4.0	|1147.00	|36	|7.0|
 
-Inner city 'hipster' suburbs were recommended together.
+* Inner city 'hipster' suburbs were also recommended together:
 
 |  |	postcode	|suburb |	state	|Venues Cluster	|Income	|Age	|Ancestry Cluster|
 | --- | --- | --- | -- | --- | --- | --- | --- |
