@@ -58,13 +58,13 @@ Most real estate search tools offer suburb profiles which include information pr
 
 My approach to this problem consisted of 5 key steps:
 
-| Step | Description | Analysis |
+| Step | Description | Inference and challenges |
 | --- | --- | --- |
 | 1 | Pull a list of Australian suburbs into a dataframe | The postcode file required some cleanup; each row represents a Distribution Centre (dc) rather than a suburb or postcode. As a list of unique suburbs, the data was filtered for unique suburbs and unnecessary columns ('dc' and 'type' column) removed|
 | 2 | For each suburb in step 1, use the Explore Endpoint of the Foursquare API to get a list of venues in the suburb. Use the K-Means algorithm in Scikit-learn to assign a cluster to each suburb based on the most prevalent types of venues returned. | Previous experience with the Foursquare API related to New York City and Toronto, so I had to confirm that the endpoint provided relevant and comprehensive recommendations for Australian cities. Sample testing conducted to ensure that the API returned expected results was successful. For example, inner city suburbs top venues were cafes/bars/restaurants, the Italian suburbs of Melbourne featured large numbers of Italian restaurants. Similar sample testing was conducted for the clusters assigned by the K-Means algorithm. |
 | 3 | Request demographic information for all suburbs, specifically Ancestry information by parents place of birth, from the Australian Bureau of Statistics using their API and use the K-Means algorithm in Scikit-learn to assign a cluster to each suburb based on the most common ancestry types| Significant exploratory analysis was required to get the API to function correctly, due to the breadth and multiple dimensions of the data provided. The 'region codes' they use for each suburb as well as the codes used to denote Ancestry had to be decoded. This code mapping was only available ABS.Stat in xml format, so an xml parser needed to be used to get the relevant suburb names and ancestry codes and merge them into the dataset. Through trial and error a K value of 10 was chosen as 10 clusters seemed to cover the cultural differences between suburbs. This 'Ancestry Cluster' was merged into the suburb list from Step 1|
 | 4 | For each suburb, create a url for respective suburb profile in https://propertydata.realestateview.com.au. Using the Beautiful Soup package, scrape Median Age and Median Weekly Income for the suburb and merge this into the suburb list from step 1 | Exploratory analysis was required to ascertain which level of the suburb profile pages 'tree' contained the required information.|
-| 5 |  Normalise the complete data, which includes suburb, 'Venues Cluster', 'Ancestry Cluster', median weekly income and median age. Define a function which, for a suburb in that data, finds the closest 10 suburbs based on the difference of the sum of all the columns. | The MinMaxScalar funtion from Scikit-Learn was used for normalisation of the data |
+| 5 |  Normalise the complete data, which includes suburb, 'Venues Cluster', 'Ancestry Cluster', median weekly income and median age. Define a function which, for a suburb in that data, finds the closest 10 suburbs based on the difference of the sum of all the columns. | The MinMaxScalar function from Scikit-Learn was used for normalization of the data |
 
 ## Section 4 - Results
 
@@ -72,7 +72,7 @@ Sample testing confirmed the accuracy of the model. Having lived in many suburbs
 
 Example results include:
 
-* Suburbs with a reputation of being wealthy and homogenous were grouped recommended together. When I input 'Toorak', the wealthiest suburb, the recommender returned the following:
+* Suburbs with a reputation of being wealthy and homogeneous were grouped recommended together. When I input 'Toorak', the wealthiest suburb, the recommender returned the following:
 
 |  |	postcode	|suburb	| state	|Venues Cluster	|Income	|Age	|Ancestry Cluster|
 | --- | --- | --- | -- | --- | --- | --- | --- |
@@ -117,7 +117,7 @@ Example results include:
 |350|	3141|	south yarra|	VIC|	0.0|	1813.00|	32|	2.0|
 |414|	3085|	yallambie|	VIC|	1.0|	1871.00|	35|	4.0|
 
-## Section 4 - Results
+## Section 4 - Analysis and discussion
 
 There are myriad other possible features that could be used to predict similar suburbs. For example:
 * Size of houses, using number of bedrooms or land size. This data is available from similar sources to the data used in this project
