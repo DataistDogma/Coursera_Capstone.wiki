@@ -112,7 +112,7 @@ Example results include:
 |135|	3008|	docklands|	VIC|	0.0|	1868.00|	30|	1.0|
 |159|	3068|	fitzroy north|	VIC|	0.0|	1920.00|	36|	5.0|
 |185|	3123|	hawthorn east|	VIC|	0.0|	1976.00|	34|	2.0|
-|311|	3181|	prahran	|       VIC|	0.0|	1850.00|	33|	4.0|
+|311|	3181|	**prahran**	|       VIC|	0.0|	1850.00|	33|	4.0|
 |317|	3054|	princes hill|	VIC|	0.0|	1857.00|	36|	1.0|
 |350|	3141|	south yarra|	VIC|	0.0|	1813.00|	32|	2.0|
 |414|	3085|	yallambie|	VIC|	1.0|	1871.00|	35|	4.0|
